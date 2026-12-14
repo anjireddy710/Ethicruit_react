@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+backend/.venv/
+.venv/
+
+# Node / Vite
+node_modules/
+frontend/dist/
+
+# Local data and secrets
+*.db
+.env
+backend/.streamlit/secrets.toml
+
+# Nested repo, not part of this project
+Ethicruit_react/
