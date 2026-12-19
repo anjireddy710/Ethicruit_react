@@ -1,0 +1,57 @@
+/* Styles for Profile, Search and Reports. Reuses the palette and classes in style.css. */
+.feature-stack { display: grid; gap: 18px; }
+.feature-grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 18px; align-items: start; }
+.feature-field { display: grid; gap: 6px; font-size: 12px; font-weight: 600; color: #3b3b3b; }
+.feature-field input:disabled { background: #f0f0ef; color: #7a7a7a; }
+.muted { color: #7a7a7a; }
+.block { display: block; margin-top: 6px; }
+.section-sub { display: flex; align-items: center; gap: 8px; margin: 18px 0 10px; font-weight: 700; font-size: 13px; color: #171717; }
+.mini-row { display: flex; align-items: center; gap: 8px; font-size: 12px; color: #3b3b3b; padding: 7px 0; border-bottom: 1px solid #ececeb; flex-wrap: wrap; }
+.mini-row span { flex: 1; min-width: 180px; }
+.checkrow { display: flex; flex-wrap: wrap; gap: 14px; }
+.small { padding: 7px 12px; font-size: 12px; margin-bottom: 14px; }
+.avatar.large { width: 56px; height: 56px; font-size: 18px; }
+
+.profile-hero { display: grid; gap: 14px; }
+.profile-head { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.profile-id { flex: 1; min-width: 200px; display: grid; gap: 3px; }
+.profile-id b { font-size: 20px; letter-spacing: -.4px; }
+.profile-id small { color: #6b6b6b; }
+.tenure { text-align: right; display: grid; gap: 2px; padding: 12px 18px; background: #111; color: #f5f5f5; border-radius: 12px; min-width: 130px; }
+.tenure span { font-size: 10px; letter-spacing: 1.4px; color: #a7a7a7; text-transform: uppercase; }
+.tenure strong { font: 800 30px Manrope, sans-serif; letter-spacing: -1px; }
+.tenure small { color: #a7a7a7; }
+
+.report-filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; align-items: end; margin-top: 16px; }
+.report-filters button { height: 40px; }
+.export-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.export-row button { display: inline-flex; align-items: center; gap: 7px; }
+
+.bar-card { display: grid; gap: 10px; }
+.bar-card > b { font-size: 14px; }
+.bar-row { display: grid; grid-template-columns: minmax(90px, 160px) 1fr 44px; gap: 10px; align-items: center; font-size: 12px; }
+.bar-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #3b3b3b; }
+.bar-track { height: 9px; background: #ececeb; border-radius: 99px; overflow: hidden; }
+.bar-track i { display: block; height: 100%; background: #171717; border-radius: 99px; }
+.bar-value { text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; }
+
+.conn-list { display: grid; gap: 8px; }
+.conn { display: flex; align-items: center; gap: 10px; font-size: 13px; padding: 8px 10px; border: 1px solid #e5e5e4; border-radius: 10px; }
+.conn span { flex: 1; }
+.conn small { font-size: 11px; }
+
+.result-list { display: grid; gap: 8px; margin-top: 12px; }
+.result-row, .job-row { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; background: #fff; border: 1px solid #e5e5e4; border-radius: 12px; padding: 11px 14px; }
+.result-row { cursor: pointer; }
+.result-row:hover { border-color: #171717; }
+.result-main { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.result-main b { font-size: 14px; }
+.result-main small { color: #6b6b6b; }
+.board { margin-top: 16px; display: grid; gap: 8px; }
+.board-head { display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #ececeb; padding-bottom: 6px; }
+.job-row a { font-size: 12px; display: inline-flex; align-items: center; gap: 4px; color: #171717; font-weight: 700; }
+
+@media (max-width: 720px) {
+  .feature-grid-2 { grid-template-columns: 1fr; }
+  .bar-row { grid-template-columns: 90px 1fr 36px; }
+}
